@@ -13,7 +13,7 @@ They are not official client requirements but rather examples that demonstrate u
 
 #Files shared via google docs
 
-These are same documents for more convenient and user friendly from google docs
+These are same documents more convenient and user friendly from google docs
 1. SRS document: https://docs.google.com/document/d/1n16S3zeDxPr0F8IIMXxZJhhN08rpcxC0cKWPv25P3p0/edit?usp=sharing
 2. Test plan: https://docs.google.com/document/d/1XyNYQzE73XoCAGb8Q1GBwjAew9yNe6XIP2s9kYvpsRk/edit?usp=sharing
 3. Test case suit: https://docs.google.com/spreadsheets/d/10iCyS0edqif7Wd5Ko4DJg69kR7krYfHX5P9hdQvc29I/edit?usp=sharing
